@@ -49,6 +49,12 @@ export interface SkillCategory {
   items: SkillItem[];
 }
 
+export interface ProjectScreenshot {
+  src: string;
+  alt: string;
+  caption?: string;
+}
+
 export interface ProjectItem {
   id: string;
   title: string;
@@ -59,6 +65,7 @@ export interface ProjectItem {
   technologies: string[];
   previewImage: string;
   previewAlt: string;
+  screenshots?: ProjectScreenshot[];
   githubUrl: string | null;
   liveUrl: string | null;
   featured?: boolean;

@@ -18,9 +18,9 @@ export const PROFILE_CONFIG: ProfileConfig = {
     'Computer Science Engineering Student | AI & ML Enthusiast | Developer',
   introduction:
     "I'm a Computer Science Engineering student passionate about technology, artificial intelligence and building meaningful digital experiences. I enjoy turning ideas into functional applications, exploring new technologies and creating solutions that combine creativity with engineering.",
-  // Configurable profile photograph path (e.g. '/images/mahalakshmi.jpg').
-  // Kept empty intentionally so no fabricated portrait is displayed until an actual photo is added.
-  profileImageUrl: '',
+  // Configurable profile photograph path.
+  profileImageUrl:
+    '/assets/aistudio/WhatsApp_Image_2026-12-09_at_15.39.06_0456b0c9.jpeg',
   profileImageAlt: 'Portrait of Mahalakshmi Gopinath',
   resumeAssetPath: '/resume/Mahalakshmi_Gopinath_Resume.pdf',
   resumeFileName: 'Mahalakshmi_Gopinath_Resume.pdf',
@@ -112,6 +112,55 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const PROJECTS_DATA: ProjectItem[] = [
+  {
+    id: 'skillsync-ai',
+    title: 'SkillSync AI',
+    subtitle: 'Intelligent Skill Gap Analyzer',
+    category: 'Web Applications',
+    featured: true,
+    description:
+      "An AI-powered web application that analyzes a user's resume against a target job description, identifies matched, partially matched and missing skills, and helps users understand their skill gaps.",
+    overview:
+      'Built with a full-stack TypeScript architecture combining React, Vite, and Tailwind CSS on the frontend with Node.js, Express.js, Google Gemini API, Supabase, and PostgreSQL to evaluate resumes, score career readiness, surface skill insights, and organize learning roadmaps.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'Node.js',
+      'Express.js',
+      'Google Gemini API',
+      'Supabase',
+      'PostgreSQL',
+    ],
+    previewImage: '/assets/aistudio/Screenshot_2026-12-09_153447_b298d738.png',
+    previewAlt:
+      'SkillSync AI workspace overview showing career readiness score and skill distribution',
+    screenshots: [
+      {
+        src: '/assets/aistudio/Screenshot_2026-12-09_153447_b298d738.png',
+        alt: 'SkillSync AI workspace overview with career readiness and skill distribution breakdown',
+        caption: 'Overview — Career Readiness & Skill Distribution',
+      },
+      {
+        src: '/assets/aistudio/Screenshot_2026-12-09_153454_30ae310e.png',
+        alt: 'SkillSync AI resume upload and target role analysis screen',
+        caption: 'New Analysis — Resume Upload & Role Evaluation',
+      },
+      {
+        src: '/assets/aistudio/Screenshot_2026-12-09_153501_4f6f5056.png',
+        alt: 'SkillSync AI skill insights view detailing matched, partial, and missing skills',
+        caption: 'Skill Insights — Matched, Partial & Missing Skills',
+      },
+      {
+        src: '/assets/aistudio/Screenshot_2026-12-09_153506_359448de.png',
+        alt: 'SkillSync AI personalized learning roadmap view with prioritized phases',
+        caption: 'Learning Roadmap — Prioritized Skill Gap Plan',
+      },
+    ],
+    githubUrl: 'https://github.com/mahalakshmi003848-jpg/SKILLSYNC',
+    liveUrl: 'https://skillsync-virid.vercel.app/',
+  },
   {
     id: 'taskflow',
     title: 'TaskFlow',

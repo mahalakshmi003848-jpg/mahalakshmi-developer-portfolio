@@ -198,7 +198,7 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
                       alt={PROFILE_CONFIG.profileImageAlt}
                       referrerPolicy="no-referrer"
                       onError={() => setImageError(true)}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-cover object-[center_35%] scale-[1.8] origin-[50%_35%]"
                     />
                   </div>
                 ) : (
